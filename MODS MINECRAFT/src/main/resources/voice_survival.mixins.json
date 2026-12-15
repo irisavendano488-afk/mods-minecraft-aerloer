@@ -1,0 +1,1 @@
+{"required":true,"package":"dev.voicesurvival.mixin","compatibilityLevel":"JAVA_21","client":["InGameHudMixin","PauseScreenMixin","ClientPlayerSprintMixin"],"mixins":["HardcoreMobMixin","LevelInfoMixin","LevelPropertiesMixin"],"injectors":{"defaultRequire":1}}

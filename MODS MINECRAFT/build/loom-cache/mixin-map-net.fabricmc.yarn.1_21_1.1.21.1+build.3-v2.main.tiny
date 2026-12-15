@@ -1,0 +1,4 @@
+v1	named	intermediary
+FIELD	dev/voicesurvival/mixin/LevelInfoMixin	Z	hardcore	field_9262
+FIELD	dev/voicesurvival/mixin/LevelPropertiesMixin	Lnet/minecraft/world/level/LevelInfo;	levelInfo	field_25030
+METHOD	dev/voicesurvival/mixin/PauseScreenMixin	(Lnet/minecraft/client/gui/Element;)Lnet/minecraft/client/gui/Element;	addDrawableChild	method_37063
